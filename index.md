@@ -61,4 +61,4 @@ If we change this policy, we'll update the effective date at the top and post th
 
 ## Contact
 
-Questions about this policy: <your-support-email@example.com>
+Questions about this policy: <valentina.farcasanu@icloud.com>
